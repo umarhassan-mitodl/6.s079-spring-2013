@@ -2,8 +2,6 @@
 content_type: page
 description: This section describes the final project, in which students were asked
   to critically evaluate a current nanotechnology article.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection
